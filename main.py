@@ -5,15 +5,13 @@ import os
 
 # The notice keeps the login instruction first.
 # The boss editing line carries the sting after it.
+# A realistic code prefix makes it read as a spoken error dialog.
+# The final word stays the spectator role with nothing after it.
 
 
 def notice_text() -> str:
     words = [
-        "Session",
-        "expired.",
-        "Log",
-        "in",
-        "again:",
+        "SESSION_EXPIRED:",
         "your",
         "boss",
         "is",
