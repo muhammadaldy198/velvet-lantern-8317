@@ -3,6 +3,9 @@
 
 import os
 
+# The notice keeps the login instruction first.
+# The boss editing line carries the sting after it.
+
 
 def notice_text() -> str:
     words = [
