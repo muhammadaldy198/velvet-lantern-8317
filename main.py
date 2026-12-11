@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Velvet lantern notice writer for the expired-session bounty."""
 
-from pathlib import Path
+import os
 
 
 def notice_text() -> str:
@@ -32,9 +32,9 @@ def main() -> None:
     text = notice_text()
     assert 1 <= len(text) <= 199
     assert "\n" not in text
-    output_path = Path("/output/entry.txt")
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(text, encoding="utf-8")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as handle:
+        handle.write(text)
 
 
 if __name__ == "__main__":

@@ -4,7 +4,11 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/velvet-lantern-8317/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/muhammadaldy198/velvet-lantern-8317/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A tiny program for the Your Session Has Expired bounty on make.fun. It writes one line to /output/entry.txt: the session-expired notice rewritten so your boss edits your budget while you watch. Nothing follows the final word.
+This repository holds a small Python program for the Your Session Has Expired bounty on make.fun.
+Running it writes exactly one line to /output/entry.txt.
+That line keeps the expired-session notice, then shows your boss editing your budget.
+You own the budget and watch it change.
+The last word is spectator, with nothing after it.
 
 ## Run it
 
